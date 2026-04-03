@@ -1,0 +1,30 @@
+{
+  "id": "com.noht.claude-editor",
+  "name": "Claude Editor",
+  "version": "1.0.0",
+  "manifestVersion": 6,
+  "host": [
+    {
+      "app": "PPro",
+      "minVersion": "24.0.0"
+    }
+  ],
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "claude-editor-panel",
+      "label": { "default": "Claude Editor" },
+      "minimumSize": { "width": 320, "height": 500 },
+      "preferredSize": { "width": 380, "height": 700 },
+      "maximumSize": { "width": 600, "height": 1200 },
+      "main": "index.html"
+    }
+  ],
+  "requiredPermissions": {
+    "network": {
+      "domains": ["https://api.anthropic.com"]
+    },
+    "localFileSystem": "request",
+    "clipboard": "readAndWrite"
+  }
+}
